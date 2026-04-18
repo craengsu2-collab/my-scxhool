@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9a6d0df98c51b6b102bd9fc23bd2fd8e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9a6d0df98c51b6b102bd9fc23bd2fd8e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9a6d0df98c51b6b102bd9fc23bd2fd8e = L.map(
+                "map_9a6d0df98c51b6b102bd9fc23bd2fd8e",
+                {
+                    center: [14.627925, 102.790264],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 18,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f15a8f79a82995a04bda3f086b2ac324 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f15a8f79a82995a04bda3f086b2ac324.addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var tile_layer_1624612943a9584095ee17c34b633b55 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1624612943a9584095ee17c34b633b55.addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var tile_layer_348051977a41747be42dd202efbcd0b1 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_348051977a41747be42dd202efbcd0b1.addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var tile_layer_acd980cc819dfa57ac48744c306d9bad = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_acd980cc819dfa57ac48744c306d9bad.addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var marker_d62001b55a92419654dd1d5a8af1bc2b = L.marker(
+                [14.627925, 102.790264],
+                {
+}
+            ).addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var icon_befb1693149257447a2f398d67d94ce3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_280f80e995a32a85809bde019db9315b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff7b688aafe012e1130f070bcb563f1a = $(`<div id="html_ff7b688aafe012e1130f070bcb563f1a" style="width: 100.0%; height: 100.0%;">โรงเรียนนางรอง</div>`)[0];
+                popup_280f80e995a32a85809bde019db9315b.setContent(html_ff7b688aafe012e1130f070bcb563f1a);
+            
+        
+
+        marker_d62001b55a92419654dd1d5a8af1bc2b.bindPopup(popup_280f80e995a32a85809bde019db9315b)
+        ;
+
+        
+    
+    
+            marker_d62001b55a92419654dd1d5a8af1bc2b.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d62001b55a92419654dd1d5a8af1bc2b.setIcon(icon_befb1693149257447a2f398d67d94ce3);
+            
+    
+            var marker_1b15d502e1ab7a623b4fa8ef4c845432 = L.marker(
+                [14.628785, 102.791813],
+                {
+}
+            ).addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var icon_32bad0c763f3972bff43d8fdd41172f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "dharmachakra",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e4ce35527d122fbaefe2404fc1f27bb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54aac6fa5635c78d79ccbae162644d8d = $(`<div id="html_54aac6fa5635c78d79ccbae162644d8d" style="width: 100.0%; height: 100.0%;">วัดป่าเรไร</div>`)[0];
+                popup_e4ce35527d122fbaefe2404fc1f27bb4.setContent(html_54aac6fa5635c78d79ccbae162644d8d);
+            
+        
+
+        marker_1b15d502e1ab7a623b4fa8ef4c845432.bindPopup(popup_e4ce35527d122fbaefe2404fc1f27bb4)
+        ;
+
+        
+    
+    
+            marker_1b15d502e1ab7a623b4fa8ef4c845432.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1b15d502e1ab7a623b4fa8ef4c845432.setIcon(icon_32bad0c763f3972bff43d8fdd41172f6);
+            
+    
+            var marker_38c3a5e1a2fe26b9c82b0122b06437eb = L.marker(
+                [14.628188, 102.7897],
+                {
+}
+            ).addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var icon_fa7d5bb81e1eb18edef6f9af29b32bec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aadb7216b09c7d533c79f76c6a807fe9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7794dd7453fd9d2b3e685b3545b47e02 = $(`<div id="html_7794dd7453fd9d2b3e685b3545b47e02" style="width: 100.0%; height: 100.0%;">ศูนย์อาหาร</div>`)[0];
+                popup_aadb7216b09c7d533c79f76c6a807fe9.setContent(html_7794dd7453fd9d2b3e685b3545b47e02);
+            
+        
+
+        marker_38c3a5e1a2fe26b9c82b0122b06437eb.bindPopup(popup_aadb7216b09c7d533c79f76c6a807fe9)
+        ;
+
+        
+    
+    
+            marker_38c3a5e1a2fe26b9c82b0122b06437eb.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_38c3a5e1a2fe26b9c82b0122b06437eb.setIcon(icon_fa7d5bb81e1eb18edef6f9af29b32bec);
+            
+    
+            var marker_7d7973f6c80d9ead5e54fe13ca4f846a = L.marker(
+                [14.6284091, 102.7900363],
+                {
+}
+            ).addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var icon_d5f9ab49f0794faed117c056f4adcb2f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "skull",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_67e503bf242d8ca0fd17f9c92f343bf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1a3ddbd6eee985673a9273b92a6a50f = $(`<div id="html_a1a3ddbd6eee985673a9273b92a6a50f" style="width: 100.0%; height: 100.0%;">หอประชุม</div>`)[0];
+                popup_67e503bf242d8ca0fd17f9c92f343bf5.setContent(html_a1a3ddbd6eee985673a9273b92a6a50f);
+            
+        
+
+        marker_7d7973f6c80d9ead5e54fe13ca4f846a.bindPopup(popup_67e503bf242d8ca0fd17f9c92f343bf5)
+        ;
+
+        
+    
+    
+            marker_7d7973f6c80d9ead5e54fe13ca4f846a.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d7973f6c80d9ead5e54fe13ca4f846a.setIcon(icon_d5f9ab49f0794faed117c056f4adcb2f);
+            
+    
+            var marker_a9177e64b39cd6f019a550adb1fe15d9 = L.marker(
+                [14.627971, 102.785209],
+                {
+}
+            ).addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+        
+    
+            var icon_0f490207231fa804dc999a33c2e12bab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d1616eccd249d02ba7ac0b28bae47329 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e0af433bf9ea02910b4a1888d5b5fa9 = $(`<div id="html_4e0af433bf9ea02910b4a1888d5b5fa9" style="width: 100.0%; height: 100.0%;">หนองตาหมู่</div>`)[0];
+                popup_d1616eccd249d02ba7ac0b28bae47329.setContent(html_4e0af433bf9ea02910b4a1888d5b5fa9);
+            
+        
+
+        marker_a9177e64b39cd6f019a550adb1fe15d9.bindPopup(popup_d1616eccd249d02ba7ac0b28bae47329)
+        ;
+
+        
+    
+    
+            marker_a9177e64b39cd6f019a550adb1fe15d9.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9177e64b39cd6f019a550adb1fe15d9.setIcon(icon_0f490207231fa804dc999a33c2e12bab);
+            
+    
+            var layer_control_05547fcf65278278880024b7ca301f3e_layers = {
+                base_layers : {
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e16\u0e19\u0e19\u0e1b\u0e01\u0e15\u0e34" : tile_layer_f15a8f79a82995a04bda3f086b2ac324,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e02\u0e32\u0e27" : tile_layer_1624612943a9584095ee17c34b633b55,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e14\u0e33" : tile_layer_348051977a41747be42dd202efbcd0b1,
+                    "\u0e20\u0e32\u0e1e\u0e14\u0e32\u0e27\u0e40\u0e17\u0e35\u0e22\u0e21 (Esri)" : tile_layer_acd980cc819dfa57ac48744c306d9bad,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_05547fcf65278278880024b7ca301f3e = L.control.layers(
+                layer_control_05547fcf65278278880024b7ca301f3e_layers.base_layers,
+                layer_control_05547fcf65278278880024b7ca301f3e_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_9a6d0df98c51b6b102bd9fc23bd2fd8e);
+
+        
+</script>
+</html>
